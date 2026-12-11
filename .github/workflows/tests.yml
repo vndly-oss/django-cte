@@ -1,4 +1,6 @@
 name: django-cte tests
+
+permissions: write-all
 on:
   push:
     branches: [main]
